@@ -182,4 +182,14 @@ https://github.com/sgvdzfbxfb/STTAlign
 
 We thank the authors of STTAlign for releasing their implementation.
 
+## Contact
+**Seungkwan Jo**
+
+jsk40871@gmail.com
+
+
+**Taejin Moon**
+
+moontaijin322@gmail.com
+
 ---
